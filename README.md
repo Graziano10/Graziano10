@@ -44,7 +44,7 @@ Alongside software engineering, I'm developing advanced cybersecurity skills in 
 ## 💼 Professional Experience
 
 ### Lead Software Developer — C.M.L. Srl
-`2025 — 2026`
+`2025 — `
 
 - Designed and developed an end-to-end **logistics CRM**, covering order creation, monitoring and real-time tracking.
 - Implemented an advanced **RBAC system** for drivers, planners, administrators and super administrators.
